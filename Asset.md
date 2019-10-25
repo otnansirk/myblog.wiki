@@ -1,0 +1,1 @@
+https://platform.sharethis.com/
